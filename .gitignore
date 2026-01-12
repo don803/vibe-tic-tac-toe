@@ -1,0 +1,78 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Codex local state (if any transient files appear)
+.codex/cache/
+
+# .NET / C#
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## Visual Studio cache/options
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+## Build artifacts
+*.tlog
+*.ilk
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.cache
+*.log
+*.tmp
+*.tmp_proj
+*.pidb
+*.svclog
+*.scc
+
+## NuGet
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+## .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Misc
+_ReSharper*/
+*.[Rr]e[Ss]harper
+.idea/
+*.sln.iml
+.eslintcache
+
+## Rider
+.idea/
+
+## Visual Studio Code
+.vscode/
+
+## Windows dumps
+*.dmp
